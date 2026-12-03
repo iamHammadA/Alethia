@@ -17,23 +17,11 @@
 ---
 
 
-### 📸 Screenshots
-
-**Research Dashboard**
-
-![Alethia Dashboard](docs/screenshots/dashboard.png)
-
-**Research Investigation**
-
-![Research Investigation](docs/screenshots/claims-and-evidences.png)
-
-**Evidence Analysis**
-
-![Evidence Analysis](docs/screenshots/research-papers.png)
-
-**Interactive Knowledge Graph**
-
-![Alethia Knowledge Graph](docs/screenshots/knowledge-graph.png)
+| Research Dashboard | Research Investigation |
+|:---:|:---:|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Research Investigation](docs/screenshots/claims-and-evidences.png) |
+| **Evidence Analysis** | **Interactive Knowledge Graph** |
+| ![Evidence Analysis](docs/screenshots/research-papers.png) | ![Knowledge Graph](docs/screenshots/knowledge-graph.png) |
 
 ## 1. Introduction
 
