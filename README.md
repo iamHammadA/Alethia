@@ -23,6 +23,12 @@
 | **Evidence Analysis** | **Interactive Knowledge Graph** |
 | ![Evidence Analysis](docs/screenshots/research-papers.png) | ![Knowledge Graph](docs/screenshots/knowledge-graph.png) |
 
+## 🎬 Alethia — Video Demonstration
+
+Watch Alethia's complete workflow, from scientific research retrieval to interactive knowledge graph generation.
+
+[▶ Watch the Alethia Demo](https://github.com/iamHammadA/Alethia/raw/refs/heads/main/docs/video-demo/video%20demo.mp4)
+
 ## 1. Introduction
 
 **Alethia** is an AI-powered scientific literature intelligence platform designed to transform unstructured research papers into structured, interconnected scientific knowledge.
