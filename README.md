@@ -16,6 +16,25 @@
 
 ---
 
+
+### 📸 Screenshots
+
+**Research Dashboard**
+
+![Alethia Dashboard](docs/screenshots/dashboard.png)
+
+**Research Investigation**
+
+![Research Investigation](docs/screenshots/claims-and-evidences.png)
+
+**Evidence Analysis**
+
+![Evidence Analysis](docs/screenshots/research-papers.png)
+
+**Interactive Knowledge Graph**
+
+![Alethia Knowledge Graph](docs/screenshots/knowledge-graph.png)
+
 ## 1. Introduction
 
 **Alethia** is an AI-powered scientific literature intelligence platform designed to transform unstructured research papers into structured, interconnected scientific knowledge.
